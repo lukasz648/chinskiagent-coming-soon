@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zamów z 1688 / Taobao – Chiński Agent</title>
+  <meta name="description" content="Wklej linki do produktów z 1688, Taobao lub od fabryki, podaj ilości i warianty, a przygotujemy indywidualną wycenę zakupu, konsolidacji i wysyłki z Chin.">
+  <meta name="theme-color" content="#fbf6ee">
+  <link rel="canonical" href="https://chinskiagent.pl/zamow-z-chin.html">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/zamow.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="logo" href="./"><img src="assets/logo/chinski-agent-logo.svg" alt="Chiński Agent – strona główna" width="476" height="100"></a>
+      <a class="back" href="./#uslugi">Wróć do usług</a>
+    </div>
+  </header>
+
+  <main class="order">
+    <div class="wrap">
+      <div class="order__head">
+        <p class="eyebrow">Zamów z 1688 / Taobao</p>
+        <h1>Wklej linki, a my wycenimy zakup</h1>
+        <p class="lead">Produkty z 1688, Taobao albo bezpośrednio od fabryki. Każde zlecenie wyceniamy indywidualnie. Zapytanie do niczego Cię nie zobowiązuje.</p>
+      </div>
+
+      <div class="order__grid">
+        <form class="oform" id="oform" novalidate>
+          <fieldset class="oform__block">
+            <legend>Produkty</legend>
+            <ol class="items" id="items"></ol>
+            <button type="button" class="btn btn--ghost btn--sm" id="add-item">
+              <span aria-hidden="true">+</span> Dodaj kolejny produkt
+            </button>
+          </fieldset>
+
+          <fieldset class="oform__block">
+            <legend>Twoje dane</legend>
+            <div class="row2">
+              <label class="field">
+                <span class="field__label">Imię <abbr title="pole wymagane">*</abbr></span>
+                <input type="text" name="name" required autocomplete="given-name" maxlength="80">
+                <span class="field__error" hidden>Podaj imię, żebyśmy wiedzieli, jak się do Ciebie zwracać.</span>
+              </label>
+              <label class="field">
+                <span class="field__label">Kraj dostawy <abbr title="pole wymagane">*</abbr></span>
+                <input type="text" name="dest" required autocomplete="country-name" maxlength="80" value="Polska">
+                <span class="field__error" hidden>Podaj kraj dostawy.</span>
+              </label>
+            </div>
+            <div class="radios" role="radiogroup" aria-label="Rodzaj zakupu">
+              <label class="radio"><input type="radio" name="who" value="prywatny" checked> <span>Zakup prywatny</span></label>
+              <label class="radio"><input type="radio" name="who" value="firmowy"> <span>Zakup firmowy</span></label>
+            </div>
+          </fieldset>
+
+          <div class="oform__submit">
+            <button type="submit" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              Wyślij zapytanie
+            </button>
+            <p class="oform__note">„Wyślij zapytanie” otworzy Twój program pocztowy z gotowym mailem na <a href="mailto:info@phdfurniture.co.uk">info@phdfurniture.co.uk</a>. Strona niczego nie wysyła ani nie zapisuje. Wiadomość wychodzi dopiero wtedy, gdy sam ją wyślesz. Szczegóły: <a href="polityka-prywatnosci.html">polityka prywatności</a>.</p>
+          </div>
+
+          <div class="preview" id="preview" hidden tabindex="-1">
+            <h2 class="preview__title">Twój mail jest gotowy</h2>
+            <p>Jeśli program pocztowy się nie otworzył albo lista jest bardzo długa, skopiuj treść i wyślij ją na <strong>info@phdfurniture.co.uk</strong> z tematem <strong>„Chiński Agent – zamówienie z 1688 / Taobao”</strong>.</p>
+            <textarea id="preview-text" rows="10" readonly aria-label="Treść maila z zapytaniem"></textarea>
+            <div class="preview__actions">
+              <button type="button" class="btn btn--ghost btn--sm" id="copy">Kopiuj treść</button>
+              <a class="btn btn--primary btn--sm" id="mailto-again" href="mailto:info@phdfurniture.co.uk">Otwórz maila ponownie</a>
+              <span class="preview__status" id="copy-status" role="status"></span>
+            </div>
+          </div>
+        </form>
+
+        <aside class="howto" aria-label="Instrukcja">
+          <h2>Jak znaleźć produkt na 1688</h2>
+          <ul class="howto__list">
+            <li>Szukaj po chińsku. Wpisz polską lub angielską nazwę w tłumacz i skopiuj chińskie słowa do wyszukiwarki 1688, bo po polsku znajdziesz niewiele.</li>
+            <li>Możesz szukać po zdjęciu: ikonka aparatu w polu wyszukiwania pokaże podobne oferty od różnych dostawców.</li>
+            <li>Porównaj kilka ofert tego samego produktu. Patrz na cenę przy Twojej ilości, minimalne zamówienie i dostępne warianty.</li>
+            <li>Skopiuj link z paska adresu przeglądarki, gdy jesteś na stronie konkretnej oferty. Taobao i sklepy fabryk działają tak samo.</li>
+          </ul>
+
+          <h2 class="howto__h2">Co dzieje się dalej</h2>
+          <ol class="howto__steps">
+            <li><strong>Wysyłasz zapytanie</strong> z formularza. Bez zakładania konta.</li>
+            <li><strong>Wyceniamy indywidualnie</strong> zakup i wysyłkę, a Ty decydujesz.</li>
+            <li><strong>Kupujemy</strong> w Twoim imieniu i zbieramy wszystko w naszym magazynie w Chinach.</li>
+            <li><strong>Wysyłamy razem</strong> jedną przesyłką do Ciebie.</li>
+          </ol>
+          <p class="howto__tip">Nie masz linku? Opisz produkt w uwagach albo dołącz zdjęcie do maila.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <template id="item-tpl">
+    <li class="item">
+      <div class="item__head">
+        <span class="item__no">Produkt <span data-no>1</span></span>
+        <button type="button" class="item__remove" data-remove>Usuń<span class="visually-hidden"> ten produkt</span></button>
+      </div>
+      <label class="field">
+        <span class="field__label">Link do produktu <abbr title="pole wymagane">*</abbr></span>
+        <input type="url" name="link" required inputmode="url" placeholder="https://detail.1688.com/offer/…" maxlength="600">
+        <span class="field__error" hidden>Wklej pełny link zaczynający się od https://</span>
+      </label>
+      <div class="row3">
+        <label class="field">
+          <span class="field__label">Ilość <abbr title="pole wymagane">*</abbr></span>
+          <input type="number" name="qty" required min="1" step="1" inputmode="numeric" placeholder="np. 50">
+          <span class="field__error" hidden>Podaj ilość (co najmniej 1).</span>
+        </label>
+        <label class="field field--wide">
+          <span class="field__label">Wariant</span>
+          <input type="text" name="variant" maxlength="200" placeholder="np. czarny, rozmiar L">
+        </label>
+      </div>
+      <label class="field">
+        <span class="field__label">Uwagi do produktu</span>
+        <input type="text" name="item_notes" maxlength="300" placeholder="np. własne logo, pakowanie, pytanie o próbkę">
+      </label>
+    </li>
+  </template>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>© 2026 Chiński Agent</span>
+      <nav aria-label="Informacje prawne">
+        <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -277,3 +277,72 @@ h1, h2, h3 { font-family: var(--font-head); font-weight: 600; line-height: 1.12;
   .svc__card--new .btn, .how .btn { width: 100%; }
   .how { padding: 22px; }
 }
+
+/* ---------- Zamów z 1688 / Taobao ---------- */
+.order { padding: clamp(28px, 5vw, 64px) 0 clamp(56px, 8vw, 96px); }
+.order__head { max-width: 680px; margin-bottom: 32px; }
+.order h1 { font-size: clamp(32px, 5vw, 52px); }
+.order__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: clamp(24px, 4vw, 48px); align-items: start; }
+.oform__block { margin: 0 0 20px; padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); min-width: 0; }
+.oform__block legend { padding: 0 8px; margin-left: -8px; font-family: var(--font-head); font-weight: 600; font-size: 22px; }
+.items { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 16px; }
+.item { padding: 18px; border-radius: 12px; background: var(--paper); border: 1px solid var(--line); }
+.item__head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.item__no { font-weight: 600; font-size: 15px; }
+.item__remove { background: none; border: 0; padding: 6px 4px; font: inherit; font-size: 14px; color: var(--red-dark); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.field { display: block; margin-top: 12px; }
+.field__label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; color: var(--ink); }
+.field__label abbr { color: var(--red-dark); text-decoration: none; }
+.field input[type="text"], .field input[type="url"], .field input[type="number"], .field textarea, .preview textarea {
+  width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid #cdb995; border-radius: 10px; background: #fff;
+  font: inherit; font-size: 16px; color: var(--ink);
+}
+.field textarea, .preview textarea { min-height: 0; resize: vertical; }
+.field input:focus, .field textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+.field input[aria-invalid="true"] { border-color: var(--red); background: #fff6f4; }
+.field__error { display: block; margin-top: 6px; font-size: 14px; color: var(--red-dark); font-weight: 600; }
+.field__error[hidden] { display: none; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.row3 { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 0 16px; }
+.radios { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.radio { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border: 1px solid #cdb995; border-radius: 999px; background: #fff; cursor: pointer; font-weight: 600; font-size: 15px; }
+.radio input { accent-color: var(--red); width: 18px; height: 18px; margin: 0; }
+.radio:has(input:checked) { border-color: var(--red); background: #fdf0ec; }
+.btn--sm { min-height: 44px; padding: 10px 18px; font-size: 15px; }
+.btn[hidden] { display: none; }
+.oform__submit { display: grid; gap: 12px; justify-items: start; }
+.oform__note { margin: 0; font-size: 14px; color: var(--muted); max-width: 62ch; }
+.preview { margin-top: 24px; padding: 22px; border-radius: var(--radius); border: 2px solid var(--red); background: #fff; }
+.preview:focus { outline: none; }
+.preview__title { font-size: 22px; }
+.preview p { margin: 8px 0 14px; font-size: 15px; color: var(--muted); }
+.preview textarea { font-size: 14px; line-height: 1.5; background: var(--paper); }
+.preview__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
+.preview__status { font-size: 14px; font-weight: 600; color: var(--ink); }
+.howto { position: sticky; top: 20px; padding: 24px; border-radius: var(--radius); background: var(--paper-2); border: 1px solid var(--line); }
+.howto h2 { font-size: 21px; }
+.howto__h2 { margin-top: 26px !important; }
+.howto__list { margin: 12px 0 0; padding-left: 1.1em; display: grid; gap: 8px; font-size: 15px; color: #3d332d; }
+.howto__steps { list-style: none; margin: 12px 0 0; padding: 0; counter-reset: s; display: grid; gap: 10px; font-size: 15px; color: #3d332d; }
+.howto__steps li { counter-increment: s; position: relative; padding-left: 38px; }
+.howto__steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: #fff; font-family: var(--font-head); font-size: 14px; }
+.howto__steps strong { color: var(--ink); }
+.howto__tip { margin: 18px 0 0; font-size: 14px; color: var(--muted); }
+.topbar__nav { display: flex; align-items: center; gap: 12px; }
+.navlink { font-weight: 600; font-size: 15px; text-decoration: none; color: var(--ink); padding: 8px 4px; }
+.navlink:hover { color: var(--red-dark); text-decoration: underline; }
+@media (max-width: 900px) {
+  .order__grid { grid-template-columns: 1fr; }
+  .howto { position: static; }
+}
+@media (max-width: 600px) {
+  .oform__block { padding: 18px 16px; }
+  .item { padding: 14px; }
+  .row2, .row3 { grid-template-columns: 1fr; }
+  .oform__submit .btn { width: 100%; }
+}
+.how { grid-template-columns: 1fr; }
+.how__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 900px) { .how__actions { justify-content: flex-start; } }
+@media (max-width: 760px) { .how__actions .btn { width: 100%; } }
+@media (max-width: 560px) { .topbar__nav .badge { display: none; } .navlink { font-size: 14px; } }
