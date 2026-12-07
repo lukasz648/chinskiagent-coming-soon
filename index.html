@@ -12,11 +12,17 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
   <link rel="canonical" href="https://chinskiagent.pl/">
+  <link rel="alternate" hreflang="pl" href="https://chinskiagent.pl/">
+  <link rel="alternate" hreflang="de" href="https://chinskiagent.pl/de/">
+  <link rel="alternate" hreflang="en" href="https://chinskiagent.pl/en/">
+  <link rel="alternate" hreflang="ru" href="https://chinskiagent.pl/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://chinskiagent.pl/">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/track.js" defer></script>
 </head>
 <body>
   <header class="hero">
@@ -26,6 +32,12 @@
         <div class="topbar__nav">
           <a class="navlink" href="zamow-z-chin.html">Zamów z 1688 / Taobao</a>
           <span class="badge">Startujemy wkrótce</span>
+          <nav class="lang" aria-label="Język strony">
+            <a href="./" lang="pl" hreflang="pl" aria-current="page" title="Polski">PL</a>
+            <a href="de/" lang="de" hreflang="de" title="Deutsch">DE</a>
+            <a href="en/" lang="en" hreflang="en" title="English">EN</a>
+            <a href="ru/" lang="ru" hreflang="ru" title="Русский">RU</a>
+          </nav>
         </div>
       </div>
     </div>
@@ -42,6 +54,7 @@
           </a>
           <a class="btn btn--ghost" href="#uslugi">Zobacz usługi</a>
         </div>
+        <p class="world"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9M12 3C9.4 5.6 8.2 8.6 8.2 12s1.2 6.4 3.8 9"/></svg>Wysyłamy w każde miejsce na świecie</p>
       </div>
       <img class="hero__seal" src="assets/logo/znak-panda.svg" alt="" width="100" height="100">
     </div>
@@ -220,12 +233,38 @@
         </div>
       </div>
     </section>
+
+    <section class="track" id="sledzenie" aria-labelledby="sledzenie-tytul">
+      <div class="wrap">
+        <div class="track__box">
+          <div>
+            <p class="eyebrow">Śledzenie przesyłek</p>
+            <h2 id="sledzenie-tytul">Gdzie jest moja paczka?</h2>
+            <p class="track__intro">Wpisz numer przesyłki, który od nas dostałeś. Pokażemy jej aktualny status u przewoźnika, od magazynu w Chinach aż do Twoich drzwi.</p>
+            <p class="track__world"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9M12 3C9.4 5.6 8.2 8.6 8.2 12s1.2 6.4 3.8 9"/></svg><span><strong>Wysyłamy w każde miejsce na świecie</strong>Polska, cała Europa i dalej. Zapytaj o wycenę do swojego kraju.</span></p>
+          </div>
+          <form class="tform" id="tform" novalidate>
+            <label for="tform-nums">Numer przesyłki</label>
+            <textarea id="tform-nums" name="nums" rows="3" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="tform-hint tform-error" placeholder="np. YT2634101400238057"></textarea>
+            <p class="tform__hint" id="tform-hint">Możesz wpisać kilka numerów naraz, każdy w nowej linii.</p>
+            <p class="tform__error" id="tform-error" role="alert" hidden>Wpisz poprawny numer przesyłki.</p>
+            <button class="btn btn--primary" type="submit">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              Śledź przesyłkę
+              <span class="visually-hidden">(otwiera 17TRACK w nowej karcie)</span>
+            </button>
+            <p class="tform__by"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>Wyniki pokazuje serwis 17TRACK w nowej karcie</p>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
     <div class="wrap">
       <span>© 2026 Chiński Agent</span>
       <nav aria-label="Informacje prawne">
+        <a href="#sledzenie">Śledzenie przesyłek</a>
         <a href="polityka-prywatnosci.html">Polityka prywatności</a>
       </nav>
     </div>
