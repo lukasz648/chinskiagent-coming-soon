@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заказ с 1688 / Taobao – Chiński Agent</title>
+  <meta name="description" content="Вставьте ссылки на товары с 1688, Taobao или фабрики, укажите количество и варианты – мы подготовим индивидуальный расчёт закупки, консолидации и доставки из Китая в любую точку мира.">
+  <meta name="theme-color" content="#fbf6ee">
+  <link rel="canonical" href="https://chinskiagent.pl/ru/zakaz.html">
+  <link rel="alternate" hreflang="pl" href="https://chinskiagent.pl/zamow-z-chin.html">
+  <link rel="alternate" hreflang="en" href="https://chinskiagent.pl/en/order.html">
+  <link rel="alternate" hreflang="de" href="https://chinskiagent.pl/de/bestellen.html">
+  <link rel="alternate" hreflang="ru" href="https://chinskiagent.pl/ru/zakaz.html">
+  <link rel="alternate" hreflang="x-default" href="https://chinskiagent.pl/zamow-z-chin.html">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/styles.css?v=20261207c">
+  <script type="application/json" id="oform-i18n">{"subject": "Chiński Agent – заказ с 1688 / Taobao", "greeting": "Здравствуйте!", "intro": "Прошу рассчитать стоимость покупки следующих товаров.", "product": "Товар", "link": "Ссылка", "qty": "Количество", "variant": "Вариант", "notes": "Примечания", "name": "Имя", "dest": "Страна доставки", "who": "Тип покупки", "regards": "С уважением,", "to": "Кому", "subj": "Тема", "copied": "Скопировано.", "selectHint": "Выделено – нажмите Ctrl+C."}</script>
+  <script src="../assets/zamow.js?v=20261207c" defer></script>
+  <script src="../assets/lang.js?v=20261207c" defer></script>
+</head>
+<body>
+  <div class="util">
+    <div class="wrap">
+      <p class="util__ship"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="util__long">Доставляем в любую точку мира</span><span class="util__short">Доставка по всему миру</span></p>
+      <details class="lang"><summary aria-label="Сменить язык: Русский"><svg class="lang__globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lang__cur">RU</span><svg class="lang__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="lang__menu"><li><a href="../zamow-z-chin.html" hreflang="pl" lang="pl"><span class="lang__name">Polski</span><span class="lang__code">PL</span></a></li><li><a href="../en/order.html" hreflang="en" lang="en"><span class="lang__name">English</span><span class="lang__code">EN</span></a></li><li><a href="../de/bestellen.html" hreflang="de" lang="de"><span class="lang__name">Deutsch</span><span class="lang__code">DE</span></a></li><li><a href="../ru/zakaz.html" hreflang="ru" lang="ru" aria-current="true"><span class="lang__name">Русский</span><span class="lang__code">RU</span></a></li></ul></details>
+    </div>
+  </div>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="logo" href="./"><img src="../assets/logo/chinski-agent-logo.svg" alt="Chiński Agent – главная" width="476" height="100"></a>
+      <a class="back" href="./#uslugi">Назад к услугам</a>
+    </div>
+  </header>
+
+  <main class="order">
+    <div class="wrap">
+      <div class="order__head">
+        <p class="eyebrow">Заказ с 1688 / Taobao</p>
+        <h1>Вставьте ссылки, а мы рассчитаем покупку</h1>
+        <p class="lead">Товары с 1688, Taobao или напрямую с фабрики. Каждый заказ рассчитываем индивидуально и доставляем в любую точку мира. Запрос ни к чему не обязывает.</p>
+      </div>
+
+      <div class="order__grid">
+        <form class="oform" id="oform" novalidate>
+          <fieldset class="oform__block">
+            <legend>Товары</legend>
+            <ol class="items" id="items"></ol>
+            <button type="button" class="btn btn--ghost btn--sm" id="add-item">
+              <span aria-hidden="true">+</span> Добавить ещё товар
+            </button>
+          </fieldset>
+
+          <fieldset class="oform__block">
+            <legend>Ваши данные</legend>
+            <div class="row2">
+              <label class="field">
+                <span class="field__label">Имя <abbr title="обязательное поле">*</abbr></span>
+                <input type="text" name="name" required autocomplete="given-name" maxlength="80">
+                <span class="field__error" hidden>Укажите имя, чтобы мы знали, как к вам обращаться.</span>
+              </label>
+              <label class="field">
+                <span class="field__label">Страна доставки <abbr title="обязательное поле">*</abbr></span>
+                <input type="text" name="dest" required autocomplete="country-name" maxlength="80" placeholder="например, Польша">
+                <span class="field__error" hidden>Укажите страну доставки.</span>
+              </label>
+            </div>
+            <div class="radios" role="radiogroup" aria-label="Тип покупки">
+              <label class="radio"><input type="radio" name="who" value="частная" checked> <span>Частная покупка</span></label>
+              <label class="radio"><input type="radio" name="who" value="для компании"> <span>Покупка для компании</span></label>
+            </div>
+          </fieldset>
+
+          <div class="oform__submit">
+            <button type="submit" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              Отправить запрос
+            </button>
+            <p class="oform__note">Кнопка «Отправить запрос» откроет вашу почтовую программу с готовым письмом на <a href="mailto:info@phdfurniture.co.uk">info@phdfurniture.co.uk</a>. Сайт ничего не отправляет и не сохраняет. Письмо уйдёт, только когда вы сами его отправите. Подробнее: <a href="privacy.html">политика конфиденциальности</a>.</p>
+          </div>
+
+          <div class="preview" id="preview" hidden tabindex="-1">
+            <h2 class="preview__title">Ваше письмо готово</h2>
+            <p>Если почтовая программа не открылась или список очень длинный, скопируйте текст и отправьте его на <strong>info@phdfurniture.co.uk</strong> с темой <strong>«Chiński Agent – заказ с 1688 / Taobao»</strong>.</p>
+            <textarea id="preview-text" rows="10" readonly aria-label="Текст письма с запросом"></textarea>
+            <div class="preview__actions">
+              <button type="button" class="btn btn--ghost btn--sm" id="copy">Копировать текст</button>
+              <a class="btn btn--primary btn--sm" id="mailto-again" href="mailto:info@phdfurniture.co.uk">Открыть письмо снова</a>
+              <span class="preview__status" id="copy-status" role="status"></span>
+            </div>
+          </div>
+        </form>
+
+        <aside class="howto" aria-label="Инструкция">
+          <h2>Как найти товар на 1688</h2>
+          <ul class="howto__list">
+            <li>Ищите на китайском. Введите название товара в переводчик и вставьте китайские слова в поиск 1688 – по-русски или по-английски найдётся немного.</li>
+            <li>Можно искать по фото: значок камеры в строке поиска покажет похожие предложения разных поставщиков.</li>
+            <li>Сравните несколько предложений на один и тот же товар. Смотрите на цену для вашего количества, минимальный заказ и доступные варианты.</li>
+            <li>Скопируйте ссылку из адресной строки браузера, находясь на странице конкретного предложения. На Taobao и в магазинах фабрик всё так же.</li>
+          </ul>
+
+          <h2 class="howto__h2">Что дальше</h2>
+          <ol class="howto__steps">
+            <li><strong>Вы отправляете запрос</strong> через форму. Без регистрации.</li>
+            <li><strong>Мы индивидуально рассчитываем</strong> покупку и доставку, а вы решаете.</li>
+            <li><strong>Мы покупаем</strong> от вашего имени и собираем всё на нашем складе в Китае.</li>
+            <li><strong>Отправляем всё вместе</strong> одной посылкой в любую точку мира.</li>
+          </ol>
+          <p class="howto__tip">Нет ссылки? Опишите товар в примечаниях или приложите фото к письму.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <template id="item-tpl">
+    <li class="item">
+      <div class="item__head">
+        <span class="item__no">Товар <span data-no>1</span></span>
+        <button type="button" class="item__remove" data-remove>Удалить<span class="visually-hidden"> этот товар</span></button>
+      </div>
+      <label class="field">
+        <span class="field__label">Ссылка на товар <abbr title="обязательное поле">*</abbr></span>
+        <input type="url" name="link" required inputmode="url" placeholder="https://detail.1688.com/offer/…" maxlength="600">
+        <span class="field__error" hidden>Вставьте полную ссылку, начинающуюся с https://</span>
+      </label>
+      <div class="row3">
+        <label class="field">
+          <span class="field__label">Количество <abbr title="обязательное поле">*</abbr></span>
+          <input type="number" name="qty" required min="1" step="1" inputmode="numeric" placeholder="например, 50">
+          <span class="field__error" hidden>Укажите количество (не меньше 1).</span>
+        </label>
+        <label class="field field--wide">
+          <span class="field__label">Вариант</span>
+          <input type="text" name="variant" maxlength="200" placeholder="например, чёрный, размер L">
+        </label>
+      </div>
+      <label class="field">
+        <span class="field__label">Примечания к товару</span>
+        <input type="text" name="item_notes" maxlength="300" placeholder="например, свой логотип, упаковка, вопрос об образце">
+      </label>
+    </li>
+  </template>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>© 2026 Chiński Agent</span>
+      <nav aria-label="Правовая информация">
+        <a href="privacy.html">Политика конфиденциальности</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -347,51 +347,53 @@ h1, h2, h3 { font-family: var(--font-head); font-weight: 600; line-height: 1.12;
 @media (max-width: 760px) { .how__actions .btn { width: 100%; } }
 @media (max-width: 560px) { .topbar__nav .badge { display: none; } .navlink { font-size: 14px; } }
 
-/* ---------- Języki ---------- */
-.lang { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,253,249,.8); }
-.lang a { display: inline-grid; place-items: center; min-width: 40px; min-height: 34px; padding: 0 8px; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: .04em; color: var(--muted); text-decoration: none; }
-.lang a:hover { color: var(--ink); background: var(--paper-2); }
-.lang a[aria-current="page"] { background: var(--ink); color: #fff; }
-.topbar .wrap > .back { margin-left: auto; }
-.topbar__end { display: flex; align-items: center; gap: 14px; }
+/* ---------- Pasek: wysyłka na cały świat + języki ---------- */
+.util { background: var(--ink); color: #f3ebe0; font-size: 13.5px; }
+.util .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 38px; }
+.util__ship { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 600; letter-spacing: .01em; }
+.util__ship svg { width: 16px; height: 16px; flex-shrink: 0; color: var(--gold); }
+.util__short { display: none; }
+.lang { position: relative; }
+.lang summary { display: flex; align-items: center; gap: 6px; min-height: 30px; padding: 0 10px; border: 1px solid rgba(255,255,255,.22); border-radius: 999px; cursor: pointer; list-style: none; font-weight: 600; font-size: 13px; letter-spacing: .04em; color: #f3ebe0; user-select: none; }
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary:hover, .lang[open] summary { background: rgba(255,255,255,.1); color: #fff; }
+.lang__globe { width: 15px; height: 15px; color: var(--gold); }
+.lang__chev { width: 14px; height: 14px; transition: transform .2s ease; }
+.lang[open] .lang__chev { transform: rotate(180deg); }
+.lang__menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 30; min-width: 180px; margin: 0; padding: 6px; list-style: none; background: var(--white); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 18px 40px -12px rgba(35,27,23,.35); transform-origin: top right; }
+.lang[open] .lang__menu { animation: lang-slide .2s cubic-bezier(.2,.8,.2,1); }
+@keyframes lang-slide { from { opacity: 0; transform: translateY(-8px) scale(.98); } to { opacity: 1; transform: none; } }
+.lang__menu a { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 12px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500; }
+.lang__menu a:hover { background: var(--paper); }
+.lang__code { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--muted); }
+.lang__menu a[aria-current] { background: var(--paper); font-weight: 700; }
+.lang__menu a[aria-current] .lang__code { color: var(--red-dark); }
+@media (prefers-reduced-motion: reduce) { .lang[open] .lang__menu { animation: none; } .lang__chev { transition: none; } }
+.util :focus-visible { outline-color: var(--gold); }
+@media (max-width: 560px) { .util__long { display: none; } .util__short { display: inline; } }
 
-/* ---------- Wysyłka na cały świat ---------- */
-.world { display: inline-flex; align-items: center; gap: 10px; margin-top: 26px; padding: 8px 16px 8px 10px; border-radius: 999px; background: var(--white); border: 1px solid #e3cfa5; font-size: 15px; font-weight: 600; color: var(--ink); }
-.world svg { width: 26px; height: 26px; flex-shrink: 0; color: var(--red); }
+.world { display: inline-flex; align-items: center; gap: 8px; margin: 18px 0 0; padding: 8px 14px; border-radius: 999px; background: var(--white); border: 1px solid var(--line); font-weight: 600; font-size: 15px; }
+.world svg { width: 18px; height: 18px; color: var(--red); flex-shrink: 0; }
 
 /* ---------- Śledzenie przesyłek ---------- */
-.track { padding: 0 0 clamp(64px, 9vw, 112px); }
-.track__box {
-  position: relative; overflow: hidden; border-radius: 20px; background: var(--ink); color: #fff;
-  padding: clamp(32px, 5vw, 56px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(24px, 4vw, 56px); align-items: center;
-}
-.track__box::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: url("img/chmury.svg") 0 0 / 240px 160px repeat; opacity: .07; filter: invert(1); }
-.track__box > * { position: relative; }
-.track .eyebrow { color: var(--gold-soft); }
-.track h2 { color: #fff; font-size: clamp(28px, 3.6vw, 40px); }
-.track__intro { margin: 14px 0 0; color: #e8ddd0; max-width: 46ch; }
-.track__world { display: flex; align-items: center; gap: 12px; margin: 22px 0 0; padding: 14px 16px; border-radius: 12px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); color: #fff; font-size: 15px; }
-.track__world svg { width: 30px; height: 30px; flex-shrink: 0; color: var(--gold); }
-.track__world strong { display: block; font-size: 16px; }
-.tform { background: var(--white); color: var(--ink); border-radius: 16px; padding: clamp(20px, 3vw, 28px); box-shadow: 0 24px 48px -16px rgba(0,0,0,.45); }
-.tform label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 8px; }
-.tform textarea {
-  width: 100%; min-height: 92px; padding: 12px 14px; border: 1px solid #cdb995; border-radius: 10px; background: #fff;
-  font: inherit; font-size: 16px; line-height: 1.5; color: var(--ink); resize: vertical; text-transform: uppercase;
-}
-.tform textarea::placeholder { text-transform: none; color: #8b7d72; }
-.tform textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
-.tform textarea[aria-invalid="true"] { border-color: var(--red); background: #fff6f4; }
-.tform__hint { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
-.tform__error { margin: 8px 0 0; font-size: 14px; font-weight: 600; color: var(--red-dark); }
-.tform__error[hidden] { display: none; }
-.tform .btn { width: 100%; margin-top: 16px; }
-.tform__by { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 12px 0 0; font-size: 13px; color: var(--muted); }
-.tform__by svg { width: 14px; height: 14px; }
+.track { padding-top: 0; }
+.track__box { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 28px 48px; align-items: center; padding: clamp(24px, 4vw, 40px); border-radius: 20px; background: var(--white); border: 1px solid var(--line); box-shadow: 0 16px 40px rgba(35,27,23,.06); }
+.track__intro { display: flex; gap: 18px; align-items: flex-start; }
+.track__icon { flex-shrink: 0; }
+.track h2 { font-size: clamp(26px, 3.2vw, 34px); }
+.track__intro p:not(.eyebrow) { margin: 10px 0 0; color: var(--muted); font-size: 16px; }
+.track__intro .eyebrow { margin-bottom: 10px; }
+.track__row { display: flex; gap: 10px; }
+.track__row input { flex: 1; min-width: 0; min-height: 52px; padding: 12px 16px; border: 1px solid #cdb995; border-radius: 10px; background: #fff; font: inherit; font-size: 17px; letter-spacing: .03em; color: var(--ink); }
+.track__row input:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+.track__row input[aria-invalid="true"] { border-color: var(--red); background: #fff6f4; }
+.track__row .btn { min-height: 52px; white-space: nowrap; border: 0; cursor: pointer; font-family: inherit; }
+.track__error { margin: 8px 0 0; font-size: 14px; font-weight: 600; color: var(--red-dark); }
+.track__error[hidden] { display: none; }
+.track__hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
 @media (max-width: 900px) { .track__box { grid-template-columns: 1fr; } }
-@media (max-width: 760px) { .topbar__end .badge { display: none; } }
-@media (max-width: 560px) { .lang a { min-width: 34px; padding: 0 6px; } .topbar .wrap { flex-wrap: wrap; } }
-
-/* Cyrylica: Fraunces i Inter (lokalne) nie mają cyrylicy, więc na stronie RU używamy systemowych krojów. */
-html[lang="ru"] { --font-head: Georgia, "Times New Roman", serif; --font-body: "Helvetica Neue", Arial, sans-serif; }
-button.btn { border: 0; cursor: pointer; font-family: inherit; }
+@media (max-width: 560px) {
+  .track__intro { flex-direction: column; gap: 12px; }
+  .track__row { flex-direction: column; }
+  .track__row .btn { width: 100%; }
+}
